@@ -35,6 +35,18 @@ A full-stack library management application featuring authentication, book manag
   <img src="https://github.com/Kiankayan/BookWise/blob/main/screenshots/3.png" width="32%" />
 </p>
 
+### KayTech – Completed
+
+A modern bilingual digital studio website built with Next.js, React and TypeScript. Features responsive design, interactive animations, custom WebGPU graphics, SEO and integrated contact and booking solutions.
+
+[**Live Website**](https://kay-tech.vercel.app/) | [**GitHub Repository**](https://github.com/KianKayan/KayTech)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kiankayan/KayTech/main/public/images/screenshots/homepage.png" width="32%" />
+  <img src="https://raw.githubusercontent.com/Kiankayan/KayTech/main/public/images/screenshots/services.png" width="32%" />
+  <img src="https://raw.githubusercontent.com/Kiankayan/KayTech/main/public/images/screenshots/system-development.png" width="32%" />
+</p>
+
 **[WorkSpot](https://github.com/Kiankayan)** - In Progress
 
 A workforce management application focused on employee management, shift planning and scheduling.
