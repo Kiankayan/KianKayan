@@ -43,7 +43,7 @@ A modern bilingual digital studio website built with Next.js, React and TypeScri
   <img src="https://raw.githubusercontent.com/Kiankayan/KayTech/main/public/images/screenshots/homepage.png" width="32%" />
   <img src="https://raw.githubusercontent.com/Kiankayan/KayTech/main/public/images/screenshots/services.png" width="32%" />
   <img src="https://raw.githubusercontent.com/Kiankayan/KayTech/main/public/images/screenshots/system-development.png" width="32%" />
-</p>****
+</p>
 
 **[WorkSpot](https://github.com/Kiankayan)** - In Progress
 
